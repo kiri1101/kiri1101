@@ -17,7 +17,7 @@
 
 I'm a Full Stack Software Engineer with 6+ years of experience designing, testing and shipping web, mobile and desktop applications.
 
-I've built, maintained and documented production-grade software for *government institutions*, *Interurban transportation companies*, and private clients, always putting care and precision ahead in each project endeavor. I practice AI-assisted development and automated QA but when it matters I go back to the old days of coding it all from scratch 👨🏽‍💻.
+I've built, maintained and documented production-grade software for government institutions, Interurban transportation companies, and private clients, always putting care and precision ahead in each project endeavor. I practice AI-assisted development and automated QA but when it matters I go back to the old days of coding it all from scratch 👨🏽‍💻.
 
 - 🌐 **Portfolio (FR/EN, with case studies):** [jordan-tukum.pages.dev](https://jordan-tukum.pages.dev/en)
 - 🎓 **Education:** B.Eng in Computer Science, option Network and IT Security, **Under the mentorship of Hochschule für Telekommunikation Leipzig** | BTech in Software Engineering, **College of Technology - University of Bamenda**
