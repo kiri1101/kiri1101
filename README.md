@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Jordan Tukum Folem
 
-### Full Stack Web & Mobile Developer &nbsp;·&nbsp; Douala, Cameroon 🇨🇲
+### Full Stack Software Engineer &nbsp;-&nbsp; Douala, Cameroon 🇨🇲
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jordan--tukum.pages.dev-2E5BA8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jordan-tukum.pages.dev/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jordan-tukum-811017137)
@@ -15,13 +15,12 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Full Stack Developer with **5+ years** of experience designing, testing and shipping web and mobile applications — several of them platforms used at **national scale** in Cameroon.
+I'm a Full Stack Software Engineer with 6+ years of experience designing, testing and shipping web, mobile and desktop applications.
 
-I've built production software for **government ministries**, **CAMRAIL**, the **Port of Douala** and the **Cameroon Civil Aviation Authority**, as well as for private-sector clients — and I care about how it's built: **2,000+ automated tests** across my recent projects, CI, and documentation.
+I've built, maintained and documented production-grade software for *government institutions*, *Interurban transportation companies*, and private clients, always putting care and precision ahead in each project endeavor. I practice AI-assisted development and automated QA but when it matters I go back to the old days of coding it all from scratch 👨🏽‍💻.
 
 - 🌐 **Portfolio (FR/EN, with case studies):** [jordan-tukum.pages.dev](https://jordan-tukum.pages.dev/en)
-- 🏗️ **Currently:** Lead Full Stack Developer at **ADWA SARL**, Douala — leading teams of 3–6 developers (Agile)
-- 🎓 **Education:** B.Sc in Computer Science, option Network and IT Security, **DIT** Douala · BTech in Software Engineering, **IUG** Douala (University of Bamenda), degree being issued
+- 🎓 **Education:** B.Eng in Computer Science, option Network and IT Security, **Under the mentorship of Hochschule für Telekommunikation Leipzig** | BTech in Software Engineering, **College of Technology - University of Bamenda**
 - 🌍 **International exposure:** official delegate of the CCAA — **AFI Aviation Week 2025**, Victoria Falls, Zimbabwe
 
 ---
