@@ -4,7 +4,7 @@
 
 ### Full Stack Software Engineer &nbsp;-&nbsp; Douala, Cameroon 🇨🇲
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jordan--tukum.pages.dev-2E5BA8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jordan-tukum.pages.dev/en)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jordan--tukum.pages.dev-2E5BA8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jordan-tukum.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jordan-tukum-811017137)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:jtukum@outlook.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/237698377389)
@@ -19,7 +19,7 @@ I'm a Full Stack Software Engineer with 6+ years of experience designing, testin
 
 I've built, maintained and documented production-grade software for government institutions, Interurban transportation companies, and private clients, always putting care and precision ahead in each project endeavor. I practice AI-assisted development and automated QA but when it matters I go back to the old days of coding it all from scratch 👨🏽‍💻.
 
-- 🌐 **Portfolio (FR/EN, with case studies):** [jordan-tukum.pages.dev](https://jordan-tukum.pages.dev/en)
+- 🌐 **Portfolio (FR/EN, with case studies):** [jordan-tukum.pages.dev](https://jordan-tukum.pages.dev)
 - 🎓 **Education:** B.Eng in Computer Science, option Network and IT Security, **Under the mentorship of Hochschule für Telekommunikation Leipzig** | BTech in Software Engineering, **College of Technology - University of Bamenda**
 - 🌍 **International exposure:** official delegate of the CCAA — **AFI Aviation Week 2025**, Victoria Falls, Zimbabwe
 
@@ -28,13 +28,13 @@ I've built, maintained and documented production-grade software for government i
 ## 📌 Featured Projects
 
 <p align="center">
-  <a href="https://jordan-tukum.pages.dev/en/projects/services-publics"><img src="https://github-profile-cards.jtukum.workers.dev/cards/services-publics.svg" width="410" alt="SERVICES PUBLICS. Lead developer. Laravel, Vue 3, Inertia, Docker."></a>
-  <a href="https://jordan-tukum.pages.dev/en/projects/bornes-libre-service"><img src="https://github-profile-cards.jtukum.workers.dev/cards/kiosks.svg" width="410" alt="Self-Service Kiosks. Lead developer. Electron, Quasar, Tauri 2, Nuxt 4, Laravel."></a>
+  <a href="https://jordan-tukum.pages.dev/projects/services-publics"><img src="https://github-profile-cards.jtukum.workers.dev/cards/services-publics.svg" width="410" alt="SERVICES PUBLICS. Lead developer. Laravel, Vue 3, Inertia, Docker."></a>
+  <a href="https://jordan-tukum.pages.dev/projects/bornes-libre-service"><img src="https://github-profile-cards.jtukum.workers.dev/cards/kiosks.svg" width="410" alt="Self-Service Kiosks. Lead developer. Electron, Quasar, Tauri 2, Nuxt 4, Laravel."></a>
   <br>
-  <a href="https://jordan-tukum.pages.dev/en/projects/ministere-fonction-publique"><img src="https://github-profile-cards.jtukum.workers.dev/cards/fonction-publique.svg" width="410" alt="Procedures Platform. Lead developer. Laravel 12, React, TypeScript, Pest."></a>
-  <a href="https://jordan-tukum.pages.dev/en/projects/conformite-bancaire"><img src="https://github-profile-cards.jtukum.workers.dev/cards/banking.svg" width="410" alt="Banking Compliance. Lead developer. Nuxt 4, TypeScript, Zod, Vitest."></a>
+  <a href="https://jordan-tukum.pages.dev/projects/ministere-fonction-publique"><img src="https://github-profile-cards.jtukum.workers.dev/cards/fonction-publique.svg" width="410" alt="Procedures Platform. Lead developer. Laravel 12, React, TypeScript, Pest."></a>
+  <a href="https://jordan-tukum.pages.dev/projects/conformite-bancaire"><img src="https://github-profile-cards.jtukum.workers.dev/cards/banking.svg" width="410" alt="Banking Compliance. Lead developer. Nuxt 4, TypeScript, Zod, Vitest."></a>
   <br>
-  <a href="https://jordan-tukum.pages.dev/en/projects/equip4safety"><img src="https://github-profile-cards.jtukum.workers.dev/cards/equip4safety.svg" width="410" alt="EQUIP4SAFETY. Technical lead. Laravel 12, Next.js 15, React 19."></a>
+  <a href="https://jordan-tukum.pages.dev/projects/equip4safety"><img src="https://github-profile-cards.jtukum.workers.dev/cards/equip4safety.svg" width="410" alt="EQUIP4SAFETY. Technical lead. Laravel 12, Next.js 15, React 19."></a>
   <a href="https://github.com/kiri1101/student-management-system"><img src="https://github-profile-cards.jtukum.workers.dev/cards/schulyf.svg" width="410" alt="SchuLyf. Public. Laravel 13, Inertia, Vue 3."></a>
 </p>
 <p align="center"><sub>Each card opens its case study or code &nbsp;·&nbsp; Also public: <a href="https://github.com/kiri1101/yt-mp3">yt-mp3</a> · <a href="https://github.com/kiri1101/qrcode-generator">QR code generator</a> · <a href="https://github.com/kiri1101/kiri1101.github.io">this portfolio</a></sub></p>
